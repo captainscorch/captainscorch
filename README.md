@@ -155,7 +155,7 @@ export {
   </tr>
   <tr>
     <td>Pushed commits</td>
-    <td>24253</td>
+    <td>25244</td>
   </tr>
   <tr>
     <td>Opened issues</td>
@@ -171,15 +171,15 @@ export {
   </tr>
   <tr>
     <td>Contributed to public repositories</td>
-    <td>68</td>
+    <td>74</td>
   </tr>
   <tr>
     <td>Top 8 most used languages</td>
-    <td> HTML  Vue  TypeScript  PHP  JavaScript  Swift  CSS  Other </td>
+    <td> HTML  TypeScript  Vue  PHP  JavaScript  Swift  CSS  Other </td>
   </tr>
   <tr>
     <td>Top 4 most used languages</td>
-    <td> HTML  Vue  TypeScript  Other </td>
+    <td> HTML  TypeScript  Vue  Other </td>
   </tr>
 </table>
 </small>
