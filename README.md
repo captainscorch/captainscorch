@@ -46,7 +46,7 @@ const technologies = {
       "Horizon",
       "PHPUnit",
     ],
-    js: ["Nuxt"],
+    js: ["Nuxt", "Next.js"],
     shopify: ["Liquid", "Hydrogen (React)", "Oxygen", "Sanity"],
   },
 
