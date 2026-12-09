@@ -46,7 +46,7 @@ const technologies = {
       "Horizon",
       "PHPUnit",
     ],
-    js: ["Nuxt", "Next.js"],
+    js: ["Nuxt"],
     shopify: ["Liquid", "Hydrogen (React)", "Oxygen", "Sanity"],
   },
 
@@ -155,7 +155,7 @@ export {
   </tr>
   <tr>
     <td>Pushed commits</td>
-    <td>25244</td>
+    <td>25545</td>
   </tr>
   <tr>
     <td>Opened issues</td>
